@@ -1,0 +1,148 @@
+Folder PATH listing for volume OS
+Volume serial number is 901E-D587
+C:.
+¦   .classpath
+¦   .project
+¦   pom.xml
+¦   README.md
+¦   structure.txt
+¦   
++---.settings
+¦       org.eclipse.jdt.core.prefs
+¦       org.eclipse.m2e.core.prefs
+¦       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   +---resources
+¦   +---test
+¦       +---java
+¦       ¦   +---com
+¦       ¦       +---capgemini
+¦       ¦           +---apitesting
+¦       ¦               +---week1
+¦       ¦                   +---crud
+¦       ¦                   ¦   +---automationexercise
+¦       ¦                   ¦   ¦       CreateAccountPayload.java
+¦       ¦                   ¦   ¦       CreateAccountUsingPOJO.java
+¦       ¦                   ¦   ¦       DeleteAccountUsingFormParams.java
+¦       ¦                   ¦   ¦       GetUserDetails.java
+¦       ¦                   ¦   ¦       UpdateAccountUsingFormParams.java
+¦       ¦                   ¦   ¦       
+¦       ¦                   ¦   +---dummyapi
+¦       ¦                   ¦   ¦       CreateNewRecordInDB.java
+¦       ¦                   ¦   ¦       CreateNewRecordInDBUsingPOJO.java
+¦       ¦                   ¦   ¦       DeleteAnEmpRecord.java
+¦       ¦                   ¦   ¦       Employee.java
+¦       ¦                   ¦   ¦       GetAllEmployeeData.java
+¦       ¦                   ¦   ¦       GetAllEmployeeDataUsingMethod.java
+¦       ¦                   ¦   ¦       GetASingleEmployeeData.java
+¦       ¦                   ¦   ¦       UpdateAnEmployeeRecord.java
+¦       ¦                   ¦   ¦       
+¦       ¦                   ¦   +---petstore
+¦       ¦                   ¦           AddPetToTheStore.java
+¦       ¦                   ¦           AddPetToTheStoreUsingPOJO.java
+¦       ¦                   ¦           Category.java
+¦       ¦                   ¦           FindPetByID.java
+¦       ¦                   ¦           Pet.java
+¦       ¦                   ¦           Tag.java
+¦       ¦                   ¦           
+¦       ¦                   +---requestbody
+¦       ¦                   ¦       PayLoad.java
+¦       ¦                   ¦       RequestBody_FromAMethod.java
+¦       ¦                   ¦       
+¦       ¦                   +---setup
+¦       ¦                           dataProvider.java
+¦       ¦                           SampledataProvider.java
+¦       ¦                           
+¦       +---resources
++---target
+¦   +---classes
+¦   ¦   +---META-INF
+¦   ¦       ¦   MANIFEST.MF
+¦   ¦       ¦   
+¦   ¦       +---maven
+¦   ¦           +---com.capgemini.apitesting
+¦   ¦               +---week1-restassured-crud
+¦   ¦                       pom.properties
+¦   ¦                       pom.xml
+¦   ¦                       
+¦   +---test-classes
+¦       +---com
+¦           +---capgemini
+¦               +---apitesting
+¦                   +---week1
+¦                       +---crud
+¦                       ¦   +---automationexercise
+¦                       ¦   ¦       CreateAccountPayload.class
+¦                       ¦   ¦       CreateAccountUsingPOJO.class
+¦                       ¦   ¦       DeleteAccountUsingFormParams.class
+¦                       ¦   ¦       GetUserDetails.class
+¦                       ¦   ¦       UpdateAccountUsingFormParams.class
+¦                       ¦   ¦       
+¦                       ¦   +---dummyapi
+¦                       ¦   ¦       CreateNewRecordInDB.class
+¦                       ¦   ¦       CreateNewRecordInDBUsingPOJO.class
+¦                       ¦   ¦       DeleteAnEmpRecord.class
+¦                       ¦   ¦       Employee.class
+¦                       ¦   ¦       GetAllEmployeeData.class
+¦                       ¦   ¦       GetAllEmployeeDataUsingMethod.class
+¦                       ¦   ¦       GetASingleEmployeeData.class
+¦                       ¦   ¦       UpdateAnEmployeeRecord.class
+¦                       ¦   ¦       
+¦                       ¦   +---petstore
+¦                       ¦           AddPetToTheStore.class
+¦                       ¦           AddPetToTheStoreUsingPOJO.class
+¦                       ¦           Category.class
+¦                       ¦           FindPetByID.class
+¦                       ¦           Pet.class
+¦                       ¦           Tag.class
+¦                       ¦           
+¦                       +---requestbody
+¦                       ¦       PayLoad.class
+¦                       ¦       RequestBody_FromAMethod.class
+¦                       ¦       
+¦                       +---setup
+¦                               dataProvider.class
+¦                               SampledataProvider.class
+¦                               
++---test-output
+    ¦   bullet_point.png
+    ¦   collapseall.gif
+    ¦   emailable-report.html
+    ¦   failed.png
+    ¦   index.html
+    ¦   jquery-3.6.0.min.js
+    ¦   navigator-bullet.png
+    ¦   passed.png
+    ¦   skipped.png
+    ¦   testng-reports.css
+    ¦   testng-reports.js
+    ¦   testng-reports1.css
+    ¦   testng-reports2.js
+    ¦   testng-results.xml
+    ¦   testng.css
+    ¦   
+    +---Default suite
+    ¦       Default test.html
+    ¦       Default test.xml
+    ¦       
+    +---junitreports
+    ¦       TEST-com.capgemini.apitesting.week1.crud.automationexercise.CreateAccountUsingPOJO.xml
+    ¦       
+    +---old
+        ¦   index.html
+        ¦   
+        +---Default suite
+                classes.html
+                Default test.properties
+                groups.html
+                index.html
+                main.html
+                methods-alphabetical.html
+                methods-not-run.html
+                methods.html
+                reporter-output.html
+                testng.xml.html
+                toc.html
+                

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-30T22:26:27 IST" name="Default suite" finished-at="2026-03-30T22:26:31 IST" duration-ms="3709">
+    <groups>
+    </groups>
+    <test started-at="2026-03-30T22:26:27 IST" name="Default test" finished-at="2026-03-30T22:26:31 IST" duration-ms="3709">
+      <class name="com.capgemini.apitesting.week1.crud.automationexercise.CreateAccountUsingPOJO">
+        <test-method signature="createAccount()[pri:0, instance:com.capgemini.apitesting.week1.crud.automationexercise.CreateAccountUsingPOJO@42e99e4a]" started-at="2026-03-30T22:26:27 IST" name="createAccount" finished-at="2026-03-30T22:26:31 IST" duration-ms="3651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAccount -->
+      </class> <!-- com.capgemini.apitesting.week1.crud.automationexercise.CreateAccountUsingPOJO -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
